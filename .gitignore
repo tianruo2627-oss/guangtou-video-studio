@@ -1,0 +1,38 @@
+# 依赖与构建缓存
+**/node_modules/
+**/__pycache__/
+*.pyc
+**/build/
+**/.remotion/
+**/.cache/
+*.log
+
+# 成品视频、试片、个人项目与预览输出
+**/out/
+projects/
+studio_kb/
+*.mp4.tmp
+
+# 私有密钥与个人配音配置（严禁提交！仅保留模板文件）
+豆包配音配置.txt
+**/豆包配音配置.txt
+.env
+.env.*
+*.key
+*.pem
+
+# 外部大型素材库、CC0 音效库与 Real-ESRGAN 可执行文件（运行 scripts/ 下脚本一键拉取）
+/remotion-libraries/
+/remotion-sfx/
+/tools/
+
+# 版权音乐（公开仓库不上传版权 BGM，请本地自行放置）
+**/bgm.mp3
+**/bgm/*.wav
+**/bgm/*.mp3
+
+# 系统与压缩包临时文件
+.DS_Store
+Thumbs.db
+desktop.ini
+*.zip
